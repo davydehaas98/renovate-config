@@ -4,8 +4,6 @@
   "extends": [
     "config:recommended",
     "docker:enableMajor",
-    //"docker:pinDigests",
-    //"helpers:pinGitHubActionDigests",
     "mergeConfidence:all-badges",
     "workarounds:bitnamiDockerImageVersioning",
     ":dependencyDashboard",
@@ -13,16 +11,13 @@
     ":gitSignOff",
     ":labels(dependencies,renovate)",
     ":pinDevDependencies",
-    ":prImmediately",
     ":reviewer(davydehaas98)",
     ":semanticCommits",
-    ":separateMultipleMajorReleases",
     ":timezone(UTC)"
   ],
 
   "baseBranchPatterns": ["develop"],
   "separateMinorPatch": true,
-  "separateMajorMinor": true,
   "separateMultipleMinor": true,
   "separateMultipleMajor": true,
 

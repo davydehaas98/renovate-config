@@ -5,5 +5,13 @@
   ],
   "baseBranchPatterns": [
     "main"
+  ],
+  "packageRules": [
+    {
+      "matchPackageNames": [
+        "renovate"
+      ],
+      "automerge": true
+    }
   ]
 }
