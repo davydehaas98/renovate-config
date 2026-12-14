@@ -14,7 +14,6 @@
     ":labels(dependencies,renovate)",
     ":pinDevDependencies",
     ":prImmediately",
-    ":rebaseStalePrs",
     ":reviewer(davydehaas98)",
     ":semanticCommits",
     ":separateMultipleMajorReleases",
@@ -41,6 +40,7 @@
   "dependencyDashboardLabels": ["renovate"],
   "dependencyDashboardOSVVulnerabilitySummary": "all",
   "osvVulnerabilityAlerts": true,
+  "rebaseWhen": "conflicted",
 
   // Package Rules
   "packageRules": [
