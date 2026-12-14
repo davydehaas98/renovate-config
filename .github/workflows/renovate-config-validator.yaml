@@ -22,5 +22,5 @@ jobs:
       - name: Install renovate
         run: npm ci
 
-      - name: Validate default.jsonc
-        run: npx renovate-config-validator --strict default.jsonc
+      - name: Validate the preset and repository config
+        run: npx renovate-config-validator --strict default.jsonc default.json renovate.json

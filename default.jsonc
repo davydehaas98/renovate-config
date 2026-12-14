@@ -16,7 +16,10 @@
     ":timezone(UTC)"
   ],
 
+  // Base branch
   "baseBranchPatterns": ["develop"],
+
+  // Branch splitting
   "separateMinorPatch": true,
   "separateMultipleMinor": true,
   "separateMultipleMajor": true,
@@ -30,14 +33,21 @@
   "prConcurrentLimit": 0,
   "prHourlyLimit": 0,
 
-  // Others
-  "configMigration": true,
+  // Rebase
+  "rebaseWhen": "conflicted",
+
+  // Dependency dashboard
   "dependencyDashboard": {
+    "enabled": true,
     "labels": ["renovate"],
     "osvVulnerabilitySummary": "all"
   },
+
+  // Vulnerabilities
   "osvVulnerabilityAlerts": true,
-  "rebaseWhen": "conflicted",
+
+  // Others
+  "configMigration": true,
 
   // Package Rules
   "packageRules": [
