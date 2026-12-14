@@ -17,7 +17,7 @@
     ":reviewer(davydehaas98)",
     ":semanticCommits",
     ":separateMultipleMajorReleases",
-    ":timezone(UTC)",
+    ":timezone(UTC)"
   ],
 
   "baseBranchPatterns": ["develop"],
@@ -37,8 +37,10 @@
 
   // Others
   "configMigration": true,
-  "dependencyDashboardLabels": ["renovate"],
-  "dependencyDashboardOSVVulnerabilitySummary": "all",
+  "dependencyDashboard": {
+    "labels": ["renovate"],
+    "osvVulnerabilitySummary": "all"
+  },
   "osvVulnerabilityAlerts": true,
   "rebaseWhen": "conflicted",
 
@@ -99,10 +101,10 @@
     // Terraform
     {
       "matchDatasources": [
-        "terraform-module", 
+        "terraform-module",
         "terraform-provider"
       ],
       "addLabels": ["terraform"]
-    },
+    }
   ]
 }
