@@ -1,6 +1,6 @@
 {
   "private": true,
   "devDependencies": {
-    "renovate": "45.42.0"
+    "renovate": "45.43.5"
   }
 }
