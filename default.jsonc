@@ -24,9 +24,6 @@
   "separateMultipleMinor": true,
   "separateMultipleMajor": true,
 
-  // Commit message
-  "commitMessageTopic": "{{depName}}",
-
   // Limits
   "branchConcurrentLimit": 0,
   "prConcurrentLimit": 0,
@@ -50,7 +47,13 @@
     // Update types
     {
       "matchUpdateTypes": ["major", "minor", "patch"],
-      "commitMessageExtra": "from {{currentVersion}} to {{newVersion}}"
+      "commitMessageTopic": "{{depName}}",
+      "commitMessageExtra": "({{currentVersion}} → {{newVersion}})"
+    },
+    {
+      "matchUpdateTypes": ["digest"],
+      "commitMessageTopic": "{{depName}}{{#if currentValue}}:{{currentValue}}{{/if}}",
+      "commitMessageExtra": "({{currentDigestShort}} → {{newDigestShort}})"
     },
     {
       "matchUpdateTypes": ["major"],
