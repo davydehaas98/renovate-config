@@ -26,15 +26,11 @@
 
   // Commit message
   "commitMessageTopic": "{{depName}}",
-  "commitMessageExtra": "from {{currentVersion}} to {{newVersion}}",
 
   // Limits
   "branchConcurrentLimit": 0,
   "prConcurrentLimit": 0,
   "prHourlyLimit": 0,
-
-  // Rebase
-  "rebaseWhen": "conflicted",
 
   // Dependency dashboard
   "dependencyDashboard": {
@@ -52,6 +48,10 @@
   // Package Rules
   "packageRules": [
     // Update types
+    {
+      "matchUpdateTypes": ["major", "minor", "patch"],
+      "commitMessageExtra": "from {{currentVersion}} to {{newVersion}}"
+    },
     {
       "matchUpdateTypes": ["major"],
       "addLabels": ["major"]
@@ -78,32 +78,23 @@
     },
 
     // Datasources
-    // Docker
     {
       "matchDatasources": ["docker"],
       "addLabels": ["docker"]
     },
-
-    // Helm
     {
       "matchDatasources": ["helm"],
       "addLabels": ["helm"],
       "bumpVersion": "patch"
     },
-
-    // Maven
     {
       "matchDatasources": ["maven"],
       "addLabels": ["maven"]
     },
-
-    // NPM
     {
       "matchDatasources": ["npm"],
       "addLabels": ["npm"]
     },
-
-    // Terraform
     {
       "matchDatasources": [
         "terraform-module",
